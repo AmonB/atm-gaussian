@@ -1,0 +1,10 @@
+# Runtime dependencies of atm (Atomic Templates Management)
+# Python >= 3.6
+
+numpy>=1.16
+pandas>=1.0
+XlsxWriter>=1.2
+tqdm>=4.30
+
+# Optional: only needed by atomic_data.py (a helper module not used by atm.py)
+# scipy>=1.3
